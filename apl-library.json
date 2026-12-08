@@ -1,0 +1,20 @@
+{
+  "name": "ci_ver",
+  "package": "ci-ver",
+  "version": "1.0.0",
+  "title": "مكتبة ci_ver — مكتبة ci_ver للغة APL للغة APL",
+  "description": "مكتبة ci_ver للغة APL. كلمات عربية للغة APL تلف حزمة ci_ver.",
+  "entry": "ci_ver_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ci-ver"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ci_ver"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ci_ver"
+}
