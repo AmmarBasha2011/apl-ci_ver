@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة ci_ver للغة APL
 
 مكتبة ci_ver للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ci_ver`.
